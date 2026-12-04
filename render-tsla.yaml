@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: options-paper-tsla
+    runtime: python
+    plan: 0.5c-512mb
+    region: virginia
+    buildCommand: python3 -m unittest discover -s tests -v
+    startCommand: python3 paper_service.py
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    disk:
+      name: tsla-paper-inbox
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: WEBHOOK_TOKEN
+        sync: false
+      - key: WEBHOOK_HOST
+        value: "0.0.0.0"
+      - key: WEBHOOK_PORT
+        value: "10000"
+      - key: WEBHOOK_DB_PATH
+        value: /var/data/inbox.sqlite3
+      - key: PAPER_OPTION_PROFILE
+        value: "TSLA"
+      - key: PAPER_ENGINE_ENABLED
+        value: "false"

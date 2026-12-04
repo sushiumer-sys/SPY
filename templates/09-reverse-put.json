@@ -1,0 +1,1 @@
+{"source_id":"choose-user-source","symbol":"{{ticker}}","timeframe":"{{interval}}","bar_time":"{{time}}","sent_at":"{{timenow}}","event":"REVERSE_PUT"}
