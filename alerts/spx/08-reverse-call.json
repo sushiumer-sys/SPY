@@ -1,0 +1,10 @@
+{
+  "source_id": "structure-spx-1m",
+  "symbol": "{{ticker}}",
+  "timeframe": "{{interval}}",
+  "bar_time": "{{time}}",
+  "sent_at": "{{timenow}}",
+  "event": "REVERSE_CALL",
+  "index_close": "{{close}}",
+  "exchange": "{{exchange}}"
+}

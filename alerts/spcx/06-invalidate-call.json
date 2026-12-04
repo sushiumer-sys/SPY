@@ -1,0 +1,8 @@
+{
+  "source_id": "structure-spcx-1m",
+  "symbol": "{{ticker}}",
+  "timeframe": "{{interval}}",
+  "bar_time": "{{time}}",
+  "sent_at": "{{timenow}}",
+  "event": "INVALIDATE_CALL"
+}
